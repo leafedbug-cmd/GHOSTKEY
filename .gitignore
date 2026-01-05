@@ -1,0 +1,17 @@
+# Ignore configuration file with secrets
+config.h
+
+# PlatformIO
+.pio/
+.vscode/
+.clang_complete
+.gcc-flags.json
+
+# Build artifacts
+*.o
+*.elf
+*.bin
+
+# OS files
+.DS_Store
+Thumbs.db
